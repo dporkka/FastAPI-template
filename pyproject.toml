@@ -12,7 +12,7 @@ keywords = ["FastAPI", "Cookiecutter", "Template"]
 
 [tool.poetry.dependencies]
 python = "^3.9"
-cookiecutter = "^1.7.3"
+cookiecutter = ">=1.7.3,<3.0.0"
 pre-commit = "^2.14.0"
 termcolor = "^1.1.0"
 pydantic = ">=1.10"
